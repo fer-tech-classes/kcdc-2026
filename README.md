@@ -4,6 +4,7 @@
 Your team merged a pile of PRs last month. Here's an uncomfortable question: **how many of them could their own authors still explain?** Not re-read and reverse-engineer — *explain*. I ran this check on my team. I pre-registered my predictions. I was wrong twice — and the misses taught me more than the hits.
 
 From the KCDC 2026 talk **"How My Team Got Worse With AI: The Hidden Tax of Generated Code"** — [Fer Cargnelutti](https://www.linkedin.com/in/pablofernandocargnelutti/?locale=en-US), Tech Lead & University Lecturer.
+> 📽️ [**Presentation**](kcdc2026.pdf). Slides reviewed during the conference.
 
 > 📋 [**Ready-to-use template:**](https://docs.google.com/spreadsheets/d/1a3CLKokOLIREiiGd_CczvPNotJecJYDC/copy). PR log, sealed-prediction sheet, interview tabs, scoreboard. Zero setup.
 
